@@ -1,0 +1,3 @@
+- insert:
+    - id: agent-skills
+      name: '@local/agent-skills'
